@@ -1,0 +1,5 @@
+{
+  "name": "Forensix AI",
+  "description": "AI-powered digital forensics assistant with real-time voice interaction for field investigators.",
+  "requestFramePermissions": ["microphone"]
+}
